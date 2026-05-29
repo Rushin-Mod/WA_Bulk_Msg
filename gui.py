@@ -341,7 +341,11 @@ class WhatsAppGUI:
                 "Select message file"
             )
             return
-
+        response=messagebox.askyesno("Check","Make sure that all of the system written files are clear for new enties.")
+        if response:
+            pass
+        else:
+            return
         self.is_running = True
 
         self.start_btn.configure(
