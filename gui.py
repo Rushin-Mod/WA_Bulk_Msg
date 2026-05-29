@@ -275,8 +275,10 @@ class WhatsAppGUI:
         if path:
             self.numbers_file = path
 
+            filename=os.path.basename(path)
+
             self.numbers_label.configure(
-                text=path
+                text=filename
             )
 
             self.log(f"Numbers file selected")
