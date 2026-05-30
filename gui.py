@@ -10,8 +10,8 @@ import time
 
 from whatsapp_sender import WhatsAppSender
 
-ctk.set_appearance_mode("dark")
-ctk.set_default_color_theme("green")
+ctk.set_appearance_mode("system")
+ctk.set_default_color_theme("whatsapp_green.json")
 
 class WhatsAppGUI:
 
@@ -486,8 +486,5 @@ class WhatsAppGUI:
 if __name__ == "__main__":
 
     root = ctk.CTk()
-    root.after(0, lambda:root.state('zoomed'))
-    icon = tkinter.PhotoImage(file="icon.png")
-    root.iconphoto(True, icon)
     app = WhatsAppGUI(root)
     root.mainloop()
