@@ -125,13 +125,17 @@ class WhatsAppSender:
                 caption_box.send_keys(caption)
                 time.sleep(random.uniform(1, 2))
             # Send media
-            send_button = WebDriverWait(self.driver, 20).until(
-                EC.element_to_be_clickable((
+            send_button = WebDriverWait(self.driver, 30).until(
+                EC.presence_of_element_located((
                     By.XPATH,
                     '//span[@data-icon="send"]'
                 ))
             )
-            send_button.click()
+
+            self.driver.execute_script(
+                "arguments[0].click();",
+                send_button
+            )
             time.sleep(random.uniform(2, 4))
         except Exception as e:
             raise Exception(
