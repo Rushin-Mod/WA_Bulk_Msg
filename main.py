@@ -1,10 +1,18 @@
-from tkinter import Tk
+import customtkinter as ctk
 from gui import WhatsAppGUI
 
+
 def main():
-    root = Tk()
-    root.after(200,lambda:root.iconbitmap("icon.ico"))
-    root.after(0, lambda:root.state('zoomed'))
+    root = ctk.CTk()
+
+    # Icon — wrap in try so missing icon never crashes the app
+    try:
+        root.after(200, lambda: root.iconbitmap("icon.ico"))
+    except Exception:
+        pass
+
+    root.after(0, lambda: root.state("zoomed"))
+
     app = WhatsAppGUI(root)
     root.mainloop()
 
