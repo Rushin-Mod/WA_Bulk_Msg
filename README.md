@@ -37,18 +37,30 @@ A modern desktop application for sending bulk WhatsApp messages through **WhatsA
 ## 📁 Project Structure
 
 ```
-.
-├── main.py                 # Application entry point
-├── gui.py                  # CustomTkinter GUI
-├── whatsapp_sender.py      # Selenium automation
-├── chrome_profile/         # Persistent Chrome profile
-├── sent.txt
-├── failed.txt
-├── icon.ico
-└── README.md
+WhatsApp-Bulk-Sender/
+│
+├── __pycache__/             # Python cache files
+├── README.md                # Project documentation
+│
+├── main.py                  # Application entry point
+├── gui.py                   # CustomTkinter graphical interface
+├── whatsapp_sender.py       # Selenium automation backend
+│
+├── whatsapp_green.json      # CustomTkinter theme
+├── icon.ico                 # Application icon
+├── icon.png                 # Repository/app icon
+│
+├── numbers.txt              # Sample phone numbers
+├── message.txt              # Sample message
+├── sent.txt                 # Successfully messaged numbers
+├── failed.txt               # Failed numbers
+├── invalid.txt              # Invalid phone numbers
+│
+└── test_file.py             # Development/testing script
 ```
 
 ---
+
 
 ## 📦 Requirements
 
